@@ -1,0 +1,17 @@
+services:
+  api:
+    build:
+      args:
+        INSTALL_REAL: "true"
+    environment:
+      - STT_PROVIDER=whisper_local
+      - OCR_PROVIDER=tesseract_local
+      - WHISPER_MODEL_SIZE=small
+      - WHISPER_DEVICE=cpu
+      - WHISPER_COMPUTE_TYPE=int8
+      - TESSERACT_LANG=eng
+    volumes:
+      - whisper_models:/root/.cache/huggingface
+
+volumes:
+  whisper_models:

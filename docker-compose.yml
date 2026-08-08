@@ -1,0 +1,11 @@
+services:
+  api:
+    build:
+      context: .
+      args:
+        INSTALL_REAL: "false"
+    ports:
+      - "8000:8000"
+    environment:
+      - STT_PROVIDER=mock
+      - OCR_PROVIDER=mock
