@@ -1,0 +1,1 @@
+[No clear speech - this clip is intentionally just breathing/ambient sound, used to test that the service does not hallucinate words over background noise.]
