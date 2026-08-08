@@ -94,7 +94,7 @@ def _parse_meta(lines: list[str]) -> LabReportMeta:
 # decimal, or "x 10^n"), then a unit token, then a reference range
 # (num - num), then an optional trailing H/L flag.
 _RESULT_ROW_RE = re.compile(
-    r"""^(?P<name>[A-Za-z][A-Za-z0-9()./%\s]*?)\s{2,}
+    r"""^(?P<name>[A-Za-z][A-Za-z0-9()./%\s]*?)\s+
         (?P<value>[<>]?\s*[\d,.]+(?:\s*[x×]\s*10\s*\^?\s*-?\d+)?)\s+
         (?P<unit>\S+)\s+
         (?P<range>-?\d+(?:\.\d+)?\s*-\s*-?\d+(?:\.\d+)?)
@@ -102,7 +102,6 @@ _RESULT_ROW_RE = re.compile(
     """,
     re.VERBOSE,
 )
-
 
 def _parse_results(lines: list[str]) -> list[LabResult]:
     results: list[LabResult] = []
