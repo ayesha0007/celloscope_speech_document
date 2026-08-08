@@ -1,8 +1,4 @@
-"""Shared fixtures for integration tests.
-
-Forces mock providers regardless of the developer's local .env, so
-these tests never accidentally try to load whisper/tesseract.
-"""
+"""Forces mock providers for integration tests, regardless of local .env."""
 from __future__ import annotations
 
 import pytest
@@ -15,7 +11,7 @@ def client(monkeypatch: pytest.MonkeyPatch) -> TestClient:
     monkeypatch.setenv("OCR_PROVIDER", "mock")
 
     from api.dependencies import _cached_settings
-    _cached_settings.cache_clear()  # env vars above only take effect on a fresh Settings()
+    _cached_settings.cache_clear()
 
     from api.main import app
     return TestClient(app)

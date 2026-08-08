@@ -105,7 +105,7 @@ def normalize_unit(raw: str) -> str:
     not guess an unfamiliar unit into a canonical bucket.
     """
     key = raw.strip().lower()
-    key = key.replace("μ", "µ")  # normalise the two visually-identical micro signs before lookup
+    key = key.replace("μ", "µ")  # µ and μ look identical but are different unicode chars# normalise the two visually-identical micro signs before lookup
     return _UNIT_CANONICAL_MAP.get(key, raw.strip())
 
 

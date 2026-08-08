@@ -1,8 +1,4 @@
-"""Unit tests for the value/unit/date/flag normalizer.
-
-Each test targets one edge case named in the brief. No test asserts
-HTTP status codes here - that's what the integration tests are for.
-"""
+"""Unit tests for the value/unit/date/flag normalizer - one test per edge case from the brief."""
 from __future__ import annotations
 
 from services.normalization import (
