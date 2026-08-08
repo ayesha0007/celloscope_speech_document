@@ -1,0 +1,8 @@
+{
+  "lines": [
+    {"text": "Grocery Receipt - SuperMart", "confidence": 90.0},
+    {"text": "Milk 2L .......... 150.00", "confidence": 85.0},
+    {"text": "Bread ............ 60.00", "confidence": 84.5},
+    {"text": "Total: 210.00", "confidence": 88.0}
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "lines": [
+    {"text": "APEX DIAGNOSTIC LAB", "confidence": 96.2},
+    {"text": "Patient Name: Rahim Uddin", "confidence": 94.8},
+    {"text": "Age: 34   Sex: Male", "confidence": 91.3},
+    {"text": "Report Date: 12/06/2026", "confidence": 93.7},
+    {"text": "Reference No: APX-2026-00871", "confidence": 90.1},
+    {"text": "Test Name        Result     Unit      Reference Range", "confidence": 88.4},
+    {"text": "Hemoglobin       13.5       g/dL      13.0 - 17.0", "confidence": 92.6},
+    {"text": "WBC Count        7,200      /cmm      4000 - 11000", "confidence": 87.9},
+    {"text": "Glucose (Fasting) 5.8       mmol/L    3.9 - 5.6      H", "confidence": 89.2},
+    {"text": "Platelet Count   <150       10^3/µL   150 - 450      L", "confidence": 85.5}
+  ]
+}
